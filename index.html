@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAYEE POS | Smart POS for Smart Business</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        payee: {
+                            green: '#07976D',
+                            orange: '#F9A20B',
+                            dark: '#12352C',
+                            light: '#F3FAF7'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-gray-800">
+
+<section class="relative min-h-screen overflow-hidden bg-payee-light">
+
+    <!-- Background Decoration -->
+    <div class="absolute -top-40 -left-40 w-96 h-96
+                bg-payee-green/10 rounded-full blur-3xl"></div>
+
+    <div class="absolute -bottom-40 -right-40 w-96 h-96
+                bg-payee-orange/10 rounded-full blur-3xl"></div>
+
+    <!-- Navbar -->
+    <nav class="relative z-10 max-w-7xl mx-auto px-6 py-7
+                flex items-center justify-between">
+
+        <a href="#" class="flex items-center gap-1">
+            <span class="text-4xl font-black tracking-tighter
+                         text-payee-green">PAY</span>
+
+            <span class="flex flex-col gap-1">
+                <span class="flex gap-1">
+                    <span class="w-5 h-2 bg-payee-orange rounded-sm"></span>
+                    <span class="w-5 h-2 bg-payee-orange rounded-sm"></span>
+                </span>
+                <span class="flex gap-1">
+                    <span class="w-5 h-2 bg-payee-orange rounded-sm"></span>
+                    <span class="w-5 h-2 bg-payee-orange rounded-sm"></span>
+                </span>
+                <span class="flex gap-1">
+                    <span class="w-5 h-2 bg-payee-orange rounded-sm"></span>
+                    <span class="w-5 h-2 bg-payee-orange rounded-sm"></span>
+                </span>
+            </span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+            <a href="#features" class="hover:text-payee-green">Features</a>
+            <a href="#about" class="hover:text-payee-green">About Us</a>
+            <a href="#contact" class="hover:text-payee-green">Contact</a>
+        </div>
+
+        <a href="#contact"
+           class="bg-payee-green text-white px-6 py-3 rounded-full
+                  font-semibold hover:bg-payee-dark transition">
+            Get Started
+        </a>
+    </nav>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 max-w-7xl mx-auto px-6
+                py-20 md:py-32">
+
+        <div class="max-w-3xl mx-auto text-center">
+
+            <span class="inline-flex items-center gap-2 px-4 py-2
+                         rounded-full bg-white border border-green-100
+                         text-payee-green text-sm font-semibold mb-8">
+                <span class="w-2 h-2 rounded-full bg-payee-orange"></span>
+                SMART POS FOR SMART BUSINESS
+            </span>
+
+            <h1 class="text-5xl md:text-7xl font-extrabold
+                       leading-tight tracking-tight text-payee-dark">
+
+                Your Business.
+                <span class="text-payee-green">Your Mobile.</span>
+
+                <br>
+
+                <span class="text-payee-orange">
+                    Your POS.
+                </span>
+            </h1>
+
+            <p class="mt-8 text-lg md:text-xl text-gray-500
+                      leading-relaxed max-w-2xl mx-auto">
+
+                Simplify your retail business with PAYEE POS.
+                A smart, mobile-friendly point of sale solution
+                designed to make selling easier, faster and more
+                affordable for small shops and supermarkets.
+
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="mt-10 flex flex-col sm:flex-row
+                        justify-center gap-4">
+
+                <a href="#contact"
+                   class="bg-payee-green text-white px-9 py-4
+                          rounded-full font-bold shadow-lg
+                          shadow-green-900/10
+                          hover:bg-payee-dark transition">
+
+                    Get Started Today →
+                </a>
+
+                <a href="#features"
+                   class="bg-white border border-gray-200
+                          text-payee-dark px-9 py-4 rounded-full
+                          font-bold hover:border-payee-green
+                          transition">
+
+                    Explore Features
+                </a>
+            </div>
+
+            <!-- Features -->
+            <div id="features"
+                 class="mt-20 grid grid-cols-1 sm:grid-cols-3
+                        gap-6 text-left">
+
+                <div class="bg-white p-6 rounded-2xl
+                            border border-gray-100 shadow-sm">
+                    <div class="text-3xl mb-4">📱</div>
+                    <h3 class="font-bold text-payee-dark text-lg">
+                        Mobile First
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2 leading-relaxed">
+                        Manage your sales directly from your mobile.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl
+                            border border-gray-100 shadow-sm">
+                    <div class="text-3xl mb-4">🌍</div>
+                    <h3 class="font-bold text-payee-dark text-lg">
+                        Multilingual
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2 leading-relaxed">
+                        Arabic, English and customizable languages.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl
+                            border border-gray-100 shadow-sm">
+                    <div class="text-3xl mb-4">⚡</div>
+                    <h3 class="font-bold text-payee-dark text-lg">
+                        Easy to Use
+                    </h3>
+                    <p class="text-sm text-gray-500 mt-2 leading-relaxed">
+                        A simple interface for everyday retail operations.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Bottom Brand Line -->
+    <div class="absolute bottom-0 left-0 w-full h-2
+                bg-gradient-to-r from-payee-green
+                via-payee-green to-payee-orange">
+    </div>
+
+</section>
+
+</body>
+</html>
